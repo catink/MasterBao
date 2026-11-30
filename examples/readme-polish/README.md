@@ -2,15 +2,15 @@
 
 **简体中文** · [English](README.en.md)
 
-CrewGPT 最初那版首页由 GPT 起草，DeepSeek 润色，GPT 定稿。以下摘自当时的三个版本。
+Master Bao 最初那版首页由 GPT 起草，DeepSeek 润色，GPT 定稿。以下摘自当时的三个版本。为便于对照，三稿中的产品名均按现名写作 Master Bao，其他文字和标点沿用各稿原样。
 
 ## 第一句，应用在哪里运行？
 
-| 环节 | 当时的原句 |
+| 环节 | 中文节选 |
 | --- | --- |
-| GPT 初稿 | CrewGPT 是一个本地 macOS 团队聊天应用。 |
-| DeepSeek 润色 | CrewGPT 是一个本地运行的 macOS 团队聊天应用。 |
-| GPT 定稿 | CrewGPT 是一款在本机运行的 macOS 团队聊天应用。 |
+| GPT 初稿 | Master Bao 是一个本地 macOS 团队聊天应用。 |
+| DeepSeek 润色 | Master Bao 是一个本地运行的 macOS 团队聊天应用。 |
+| GPT 定稿 | Master Bao 是一款在本机运行的 macOS 团队聊天应用。 |
 
 初稿把“本地”“macOS”“团队聊天”连在一起。DeepSeek 加的“运行”让“本地”有了明确的指向。GPT 定稿时把前半句顺成了“一款在本机运行的”，保留了这处改动。
 
@@ -24,4 +24,4 @@ CrewGPT 最初那版首页由 GPT 起草，DeepSeek 润色，GPT 定稿。以下
 
 DeepSeek 用标点把三次传话串了起来。GPT 定稿时又拆成短句，让读者跟着作者一步一步走。作者对模型的评价，例如“顶级牛马”和“不说人话”，在两轮修改里都保留了。
 
-[返回 CrewGPT 项目介绍](../../README.md)
+[返回 Master Bao 项目介绍](../../README.md)

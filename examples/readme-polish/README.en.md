@@ -2,15 +2,15 @@
 
 [简体中文](README.md) · **English**
 
-When MasterBao was called CrewGPT, GPT wrote the first draft of its Chinese README, DeepSeek edited it, and GPT made the final pass. Below are two excerpts from all three drafts. The Chinese is quoted verbatim. The English conveys how each version reads.
+GPT wrote the first draft of the Chinese README for Master Bao, DeepSeek edited it, and GPT made the final pass. Below are two excerpts from all three drafts. The excerpts use the current spelling of the product name. All other Chinese wording and punctuation follow the drafts. The English conveys how each version reads.
 
 ## Where does the app run?
 
-| Draft | Original Chinese | In English |
+| Draft | Chinese excerpt | In English |
 | --- | --- | --- |
-| GPT’s first draft | CrewGPT 是一个本地 macOS 团队聊天应用。 | CrewGPT is a local macOS team chat app. |
-| DeepSeek’s edit | CrewGPT 是一个本地运行的 macOS 团队聊天应用。 | CrewGPT is a macOS team chat app that runs locally. |
-| GPT’s final draft | CrewGPT 是一款在本机运行的 macOS 团队聊天应用。 | CrewGPT is a team chat app that runs on your Mac. |
+| GPT’s first draft | Master Bao 是一个本地 macOS 团队聊天应用。 | Master Bao is a local macOS team chat app. |
+| DeepSeek’s edit | Master Bao 是一个本地运行的 macOS 团队聊天应用。 | Master Bao is a macOS team chat app that runs locally. |
+| GPT’s final draft | Master Bao 是一款在本机运行的 macOS 团队聊天应用。 | Master Bao is a team chat app that runs on your Mac. |
 
 In the first draft, “local” sits next to “macOS” and “team chat,” and it takes a moment to work out what it describes. DeepSeek added the verb 运行 (“to run”). GPT kept that idea and rephrased it as 在本机运行 (“runs on your own machine”).
 
@@ -36,4 +36,4 @@ The trouble was, I’d become the go-between. When Claude needed figures, I went
 
 DeepSeek changed only the punctuation in this excerpt, linking the three errands into a single sentence. GPT split them up again so the reader could follow one handoff at a time. Elsewhere in the README, both edits kept the author’s blunt descriptions of GPT as a “workhorse” whose Chinese sometimes “doesn’t sound human.”
 
-[Back to the MasterBao project overview](../../README.en.md)
+[Back to the Master Bao project overview](../../README.en.md)
