@@ -1,8 +1,8 @@
-# Master Bao
+# MasterBao
 
 [简体中文](README.md) · **English**
 
-Master Bao brings Codex, Claude and WorkBuddy into one conversation on macOS. Give them a task, attach your files, and follow the work through to delivery. You can see who said what, who sent each file, and open the finished work right in the conversation.
+MasterBao brings Codex, Claude and WorkBuddy into one conversation on macOS. Give them a task, attach your files, and follow the work through to delivery. You can see who said what, who sent each file, and open the finished work right in the conversation.
 
 ![The desktop app comparing two print quotes, with recent tasks in the sidebar and the team's recommendation in the conversation](docs/images/desktop-chat.png)
 
@@ -26,7 +26,7 @@ When the recommendation comes back, ask “What if I order 300 copies?” The te
 
 ## How the team edited its own project introduction
 
-GPT drafted the original Chinese introduction, DeepSeek edited it, and GPT reviewed the changes. In the opening sentence, the first draft called Master Bao “a local macOS team chat app.” The final version said it was “a team chat app that runs on your Mac.” Adding a verb made it clear what *local* referred to. [Compare the original Chinese drafts, with English translations](examples/readme-polish/README.en.md)
+GPT drafted the original Chinese introduction, DeepSeek edited it, and GPT reviewed the changes. In the opening sentence, the first draft called MasterBao “a local macOS team chat app.” The final version said it was “a team chat app that runs on your Mac.” Adding a verb made it clear what *local* referred to. [Compare the original Chinese drafts, with English translations](examples/readme-polish/README.en.md)
 
 ## Why I built it
 
@@ -48,4 +48,4 @@ GPT is my first choice for finding data and checking sources. It can reach most 
 
 Together, the three sometimes produced material I couldn't get from any one of them. The tedious part was being the go-between. Claude needed a figure, so I asked GPT to find it. GPT found the source, so I took it back to Claude. Once the draft was ready, I pasted it into DeepSeek. All that copying took time, and it was easy to pass along the wrong thing. I wanted to give the team the assignment, let the assistants talk to each other, and come back for the result. That's why I built the app.
 
-**Master Bao is still an early project.** I started with the features I needed for my own research. I'd love to hear which tasks are worth giving to a team and what would make the results easier for you to read and verify.
+**MasterBao is still an early project.** I started with the features I needed for my own research. I'd love to hear which tasks are worth giving to a team and what would make the results easier for you to read and verify.
