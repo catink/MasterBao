@@ -4,15 +4,17 @@
 
 MasterBao brings Codex, Claude and WorkBuddy into one conversation on macOS. Give them a task, attach your files, and follow the work through to delivery. You can see who said what, who sent each file, and open the finished work right in the conversation.
 
-![The desktop app comparing two print quotes, with recent tasks in the sidebar and the team's recommendation in the conversation](docs/images/desktop-chat.png)
+The screenshots in this guide use English labels and sample conversations.
+
+![The desktop app comparing two print quotes, with recent tasks in the sidebar and the team's recommendation in the conversation](docs/images/desktop-chat-en.png)
 
 ## Getting started
 
-1. **Choose your assistants.** In Settings (设置), choose a model and reasoning level for each assistant you want to use. The Usage section (使用额度) shows how much of your five-hour and weekly allowances you have left for Codex and Claude, along with your remaining WorkBuddy credits. The available options depend on your account.
+1. **Choose your assistants.** In Settings (设置), choose a model and reasoning level for each assistant you want to use. Under Remaining allowances (使用额度), you can check your five-hour and weekly balances for Codex and Claude, along with your WorkBuddy credits. The available options depend on your account.
 2. **Describe what you want back.** Select New chat (新对话) and tell the team what you need. Use Add attachment (添加附件), or copy a file in Finder and paste it into the message box. If you dictate a message, you can edit the transcript before sending it.
 3. **Read the result and follow up.** Save the delivered files or ask for a revision in the same chat. Select View full conversation (查看完整对话) to read each assistant's contribution in order, including review comments, revisions and attachments. You can come back to the task later from the history in the left sidebar.
 
-![Settings showing model choices, reasoning levels and remaining usage allowances. The figures are demo data.](docs/images/desktop-settings.png)
+![Light-themed Settings showing model choices, reasoning levels and remaining usage allowances. The figures are demo data.](docs/images/desktop-settings-en.png)
 
 ## What can you use it for?
 
@@ -22,7 +24,7 @@ Say you have two PDF quotes from printers. Attach both to a single message and a
 
 When the recommendation comes back, ask “What if I order 300 copies?” The team can use the quotes already in the conversation. For a research brief, you might attach a draft and a spreadsheet, then ask the team to check the figures, flag conclusions the evidence doesn't support, and polish the Chinese.
 
-![A group chat in which three assistants discuss a map for an open house. Each message and image is shown with its sender.](docs/images/task-group-chat.png)
+![A group chat in which three assistants discuss a map for an open house. Each message and image is shown with its sender.](docs/images/task-group-chat-en.png)
 
 ## How the team edited its own project introduction
 
