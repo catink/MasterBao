@@ -1,4 +1,8 @@
-# CrewGPT
+# MasterBao
+
+**简体中文** · [English](README.en.md)
+
+MasterBao 是项目现在的品牌名。以下介绍和截图中的 CrewGPT 是桌面应用原名。
 
 CrewGPT 是一款 macOS 多 AI 协作应用。把任务和资料发到一个对话里，就能让 Codex、Claude 和 WorkBuddy 一起工作。你可以看到谁说了什么、谁发来了文件，也可以直接打开最后的成果。
 

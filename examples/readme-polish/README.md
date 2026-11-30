@@ -1,5 +1,7 @@
 # 一篇项目介绍，两处改稿对照
 
+**简体中文** · [English](README.en.md)
+
 CrewGPT 最初那版首页由 GPT 起草，DeepSeek 润色，GPT 定稿。以下摘自当时的三个版本。
 
 ## 第一句，应用在哪里运行？
