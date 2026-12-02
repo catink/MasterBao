@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · **English**
 
-MasterBao brings Codex, Claude and WorkBuddy into one conversation on macOS. Give them a task, attach your files, and follow the work through to delivery. You can see who said what, who sent each file, and open the finished work right in the conversation.
+MasterBao brings Codex, Claude, WorkBuddy and Google Antigravity into one conversation on macOS. Give them a task, attach your files, and follow the work through to delivery. You can see who said what, who sent each file, and open the finished work right in the conversation.
 
 The screenshots in this guide use English labels and sample conversations.
 
@@ -10,7 +10,7 @@ The screenshots in this guide use English labels and sample conversations.
 
 ## Getting started
 
-1. **Choose your assistants.** In Settings (设置), choose a model and reasoning level for each assistant you want to use. Under Remaining allowances (使用额度), you can check your five-hour and weekly balances for Codex and Claude, along with your WorkBuddy credits. The available options depend on your account.
+1. **Choose your assistants.** In Settings (设置), choose a model and reasoning level for each assistant you want to use. Under Remaining allowances (使用额度), you can check your five-hour and weekly balances for Codex and Claude, your WorkBuddy credits and the allowances Google reports for each Antigravity model group. To involve Gemini, select one of the Gemini models available to your account under Antigravity, then give it a role in your message.
 2. **Describe what you want back.** Select New chat (新对话) and tell the team what you need. Use Add attachment (添加附件), or copy a file in Finder and paste it into the message box. If you dictate a message, you can edit the transcript before sending it.
 3. **Read the result and follow up.** Save the delivered files or ask for a revision in the same chat. Select View full conversation (查看完整对话) to read each assistant's contribution in order, including review comments, revisions and attachments. You can come back to the task later from the history in the left sidebar.
 
