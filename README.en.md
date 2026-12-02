@@ -10,11 +10,13 @@ The screenshots in this guide use English labels and sample conversations.
 
 ## Getting started
 
-1. **Choose your assistants.** In Settings (设置), choose a model and reasoning level for each assistant you want to use. Under Remaining allowances (使用额度), you can check your five-hour and weekly balances for Codex and Claude, your WorkBuddy credits and the allowances Google reports for each Antigravity model group. To involve Gemini, select one of the Gemini models available to your account under Antigravity, then give it a role in your message.
-2. **Describe what you want back.** Select New chat (新对话) and tell the team what you need. Use Add attachment (添加附件), or copy a file in Finder and paste it into the message box. If you dictate a message, you can edit the transcript before sending it.
+1. **Choose a model and reasoning effort.** Open Settings (设置) and find your assistant under Current models (当前模型). To use Gemini, select it from the **Model** menu in the Antigravity row, then choose a level under **Reasoning effort**. For example, Gemini 4 Carbon offers Low, Medium and High. The models and levels you see depend on your account.
+2. **Describe what you want back.** Select New chat (新对话) and tell the team what you need. To give Gemini a specific job, try “Ask Gemini to check the shipping charges on both quotes.” Use Add attachment (添加附件), or copy a file in Finder and paste it into the message box. If you dictate a message, you can edit the transcript before sending it.
 3. **Read the result and follow up.** Save the delivered files or ask for a revision in the same chat. Select View full conversation (查看完整对话) to read each assistant's contribution in order, including review comments, revisions and attachments. You can come back to the task later from the history in the left sidebar.
 
-![Light-themed Settings showing model choices, reasoning levels and remaining usage allowances. The figures are demo data.](docs/images/desktop-settings-en.png)
+Under Remaining allowances (使用额度), you can check the five-hour and weekly balances for Codex and Claude, your WorkBuddy credits, and the remaining allowance for each Antigravity model group. The screenshot uses sample figures.
+
+![MasterBao Settings in light mode. Antigravity has Gemini 4 Carbon selected under Model and High under Reasoning effort. Remaining allowances appear below.](docs/images/desktop-settings-en.png)
 
 ## What can you use it for?
 
