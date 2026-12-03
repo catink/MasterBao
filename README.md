@@ -1,4 +1,4 @@
-# MasterBao
+# <img src="docs/images/masterbao-mark.svg" width="36" height="36" align="center" alt=""> MasterBao
 
 **简体中文** · [English](README.en.md)
 
