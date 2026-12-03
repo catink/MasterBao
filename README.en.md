@@ -14,6 +14,8 @@ The screenshots in this guide use English labels and sample conversations.
 2. **Describe what you want back.** Select New chat (新对话) and tell the team what you need. To give Gemini a specific job, try “Ask Gemini to check the shipping charges on both quotes.” Use Add attachment (添加附件), or copy a file in Finder and paste it into the message box. If you dictate a message, you can edit the transcript before sending it.
 3. **Read the result and follow up.** Save the delivered files or ask for a revision in the same chat. Select View full conversation (查看完整对话) to read each assistant's contribution in order, including review comments, revisions and attachments. You can come back to the task later from the history in the left sidebar.
 
+The chat shows when Antigravity starts work. If it has not started after three minutes, MasterBao cancels the request. Once work begins, MasterBao waits for the result. If the request has been sent and its status is still unclear, the chat tells you it is still waiting.
+
 Under Remaining allowances (使用额度), you can check the five-hour and weekly balances for Codex and Claude, your WorkBuddy credits, and the remaining allowance for each Antigravity model group. The screenshot uses sample figures.
 
 ![MasterBao Settings in light mode. Antigravity has Gemini 4 Carbon selected under Model and High under Reasoning effort. Remaining allowances appear below.](docs/images/desktop-settings-en.png)
